@@ -110,6 +110,71 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 **Time**: ~1.5 hours for 2 passages
 
+## Deployment
+
+### Deploy to Vercel (Recommended)
+
+The easiest way to deploy this Next.js app is using [Vercel](https://vercel.com).
+
+#### Method 1: Deploy via Web (Easiest)
+
+1. Go to [vercel.com](https://vercel.com) and sign in with GitHub
+2. Click "Add New Project"
+3. Import your GitHub repository
+4. Configure environment variables:
+   - `NEXT_PUBLIC_SUPABASE_URL`
+   - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+   - `GEMINI_API_KEY`
+5. Click "Deploy"
+
+Your app will be live at `https://your-project.vercel.app`
+
+#### Method 2: Deploy via CLI
+
+```bash
+# Install Vercel CLI
+npm i -g vercel
+
+# Login
+vercel login
+
+# Deploy
+vercel
+
+# Add environment variables
+vercel env add NEXT_PUBLIC_SUPABASE_URL
+vercel env add NEXT_PUBLIC_SUPABASE_ANON_KEY
+vercel env add GEMINI_API_KEY
+
+# Deploy to production
+vercel --prod
+```
+
+### Other Deployment Options
+
+- **Netlify**: Connect your GitHub repo at [netlify.com](https://netlify.com)
+- **Railway**: Deploy at [railway.app](https://railway.app)
+- **Self-hosted**: Build with `npm run build` and run with `npm start`
+
+### Environment Variables
+
+Make sure to set these in your deployment platform:
+
+```
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+## PWA Installation
+
+Once deployed, you can install the app on your iPhone:
+
+1. Open the deployed URL in Safari
+2. Tap the Share button
+3. Scroll down and tap "Add to Home Screen"
+4. The app icon will appear on your home screen
+
 ## License
 
 MIT
