@@ -1,4 +1,4 @@
-# Hi there, I'm Sikyung Choi 👋
+# Hi there, I'm Sikyong Choi 👋
 
 ### Head of Academic Affairs at Seosang High School | English Education Specialist & Google Champion
 > "Bridging advanced pedagogical frameworks and Generative AI to automate educational administration and innovate English language learning."
